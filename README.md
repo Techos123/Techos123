@@ -44,7 +44,7 @@
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cmake,git&perline=3" alt="C, CMake, and Git" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,cmake,git&perline=5" alt="C, C++, Python, CMake, and Git" />
 </p>
 
 <p align="center">
@@ -58,4 +58,3 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techos123/Techos123/output/github-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/Techos123/Techos123/output/github-snake.svg" alt="Contribution snake" />
 </picture>
-
