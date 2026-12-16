@@ -12,28 +12,33 @@
 
 ## 🔭 Focus
 
-- **Robot motion control**：四轮差速底盘运动学与动力学解算、航向角闭环和定角转向。
-- **Embedded firmware**：基于 STM32H723 与 STM32F407 开发控制固件，使用 FreeRTOS 管理实时任务。
-- **Hardware integration**：连接 DJI 3508/C620 电机与 N100 IMU，处理 FDCAN、UART 和 USB CDC 通信。
-- **Build systems**：使用 ST ARM Clang、CMake 和 Ninja 构建 STM32 固件。
+- **Robot motion control**：完成移动机器人底盘正逆运动学与动力学解算，实现航向角闭环控制。
+- **Embedded firmware**：基于 STM32H7 与 STM32F4 系列开发固件，结合 FreeRTOS 任务调度与状态机管理实时控制流程。
+- **Hardware integration**：集成 DJI 3508/C620 等电机控制系统，处理 CAN、FDCAN、UART 与 USB CDC 通信。
+- **Build tooling**：使用 ST ARM Clang、CMake 和 Ninja 构建固件，并维护 Python 工具配置 STM32 工程开发环境。
 
 ## 🧩 Featured Projects
 
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Techos123/robocup">robocup</a></h3>
-      <p>STM32H723 四轮差速底盘控制固件，集成 DJI 3508/C620 电机控制、N100 IMU 航向闭环与 USB CDC 运动协议。</p>
-      <p><code>STM32H723</code> <code>FDCAN</code> <code>PID</code></p>
+      <h3><a href="https://github.com/Techos123/Mechanical-Engineering-Innovation-2027">Mechanical-Engineering-Innovation-2027</a></h3>
+      <p>基于 STM32F407 的 FreeRTOS 固件工程，使用 ST ARM Clang、CMake 和 Ninja 构建。</p>
+      <p><code>STM32F407</code> <code>FreeRTOS</code> <code>CMake</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Techos123/Mechanical-Engineering-Innovation-2027">Mechanical-Engineering-Innovation-2027</a></h3>
-      <p>STM32F407 固件工程，采用 FreeRTOS 与 ST ARM Clang，通过 CMake presets 和 Ninja 构建。</p>
-      <p><code>STM32F407</code> <code>FreeRTOS</code> <code>CMake</code></p>
+      <h3><a href="https://github.com/Techos123/stm32-env-configurator">stm32-env-configurator</a></h3>
+      <p>Python 工具，用于配置 STM32 工程的构建、格式化与 OpenOCD 烧录环境。</p>
+      <p><code>Python</code> <code>CMake</code> <code>OpenOCD</code></p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Techos123/robocup">robocup</a></h3>
+      <p>基于 STM32H723 的四轮差速底盘控制固件，涵盖运动控制、航向闭环和电机通信。</p>
+      <p><code>STM32H723</code> <code>FDCAN</code> <code>PID</code></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Techos123/sust_robozb">sust_robozb</a></h3>
       <p>RoboCon 战队电控开源项目。</p>
       <p><code>Robotics</code> <code>Embedded Control</code></p>
@@ -48,8 +53,8 @@
 </p>
 
 <p align="center">
-  <strong>Microcontrollers</strong> STM32H723 · STM32F407 &nbsp; <strong>RTOS</strong> FreeRTOS<br />
-  <strong>Control</strong> Kinematics · PID · IMU &nbsp; <strong>Communication</strong> FDCAN · UART · USB CDC
+  <strong>Microcontrollers</strong> STM32H7 · STM32F4 &nbsp; <strong>RTOS</strong> FreeRTOS<br />
+  <strong>Control</strong> Kinematics · PID · IMU &nbsp; <strong>Interfaces</strong> CAN · FDCAN · UART · USB CDC
 </p>
 
 ## 🐍 Contributions
